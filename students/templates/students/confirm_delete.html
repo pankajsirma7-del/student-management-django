@@ -1,0 +1,7 @@
+<h1>Delete {{ student.name }}?</h1>
+
+<form method="post">
+  {% csrf_token %}
+  <button type="submit">Yes, delete</button>
+  <a href="{% url 'student_list' %}">Cancel</a>
+</form>
