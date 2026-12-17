@@ -2,6 +2,8 @@
 
 A Django web app to manage student records with add, edit, delete and search features.
 
+![Student list](screenshot.png)
+
 ## Features
 - Add, edit and delete students
 - Search students by name
@@ -15,6 +17,7 @@ A Django web app to manage student records with add, edit, delete and search fea
 - Django
 - SQLite
 - HTML
+- Bootstrap
 
 ## Setup
 
