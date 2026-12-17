@@ -10,6 +10,13 @@
   <nav class="navbar navbar-dark bg-dark mb-4">
     <div class="container">
       <a class="navbar-brand" href="{% url 'student_list' %}">Student Management</a>
+      {% if user.is_authenticated %}
+      <form method="post" action="{% url 'logout' %}" class="d-flex align-items-center mb-0">
+        {% csrf_token %}
+        <span class="text-white me-3">Hi, {{ user.username }}</span>
+        <button type="submit" class="btn btn-outline-light btn-sm">Logout</button>
+       </form>
+       {% endif %}
     </div>
   </nav>
 
