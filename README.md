@@ -6,6 +6,8 @@ A Django web app to manage student records with add, edit, delete and search fea
 - Add, edit and delete students
 - Search students by name
 - Unique roll number and email validation
+- Login and logout (all pages protected)
+- Bootstrap-styled interface
 - Django admin panel for managing data
 
 ## Tech Stack
@@ -30,7 +32,7 @@ python manage.py runserver
 Open http://127.0.0.1:8000/ in your browser.
 
 ## Future Improvements
-- User login
 - Pagination
 - Attendance and marks tracking
-- Bootstrap styling
+- CSV export
+- Deployment
